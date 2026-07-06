@@ -1,0 +1,22 @@
+.git
+node_modules
+.output
+.vinxi
+.nitro
+.tanstack
+dist
+dist-ssr
+.wrangler
+.claude
+*.log
+.env
+.env.*
+.DS_Store
+.idea
+.vscode
+README.md
+
+# Видео (~230 МБ) в образ НЕ кладём — они отдаются из k8s-тома salon-media,
+# смонтированного в .output/public/{videos,works}. См. k8s-infra/landings/salon.
+public/videos
+public/works
